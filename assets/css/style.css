@@ -1,0 +1,115 @@
+/* TEMA CLARO (padrão) */
+:root,
+[data-bs-theme="light"] {
+  --bs-body-bg: #EFEFEF;
+  --bs-body-bg-rgb: 239, 239, 239;
+  --bs-body-color: #231F20;
+  --bs-body-color-rgb: 35, 31, 32;
+
+  --bs-primary: #0072BB;
+  --bs-primary-rgb: 0, 114, 187;
+  --bs-link-color-rgb: 0, 114, 187;
+  --bs-link-hover-color-rgb: 0, 90, 148;
+
+  /* variáveis suas */
+  --cor-superficie: #E8E8E8;   /* navbar */
+  --cor-destaque-hover: #005A94;
+  --cor-texto-botao: #fff;
+  --cor-trilho: #CFCFCF;
+  --sombra: rgba(35, 31, 32, 0.12);
+}
+
+/* TEMA ESCURO */
+[data-bs-theme="dark"] {
+  --bs-body-bg: #231F20;
+  --bs-body-bg-rgb: 35, 31, 32;
+  --bs-body-color: #EBEBEB;
+  --bs-body-color-rgb: 235, 235, 235;
+
+  --bs-primary: #4DA3DB;
+  --bs-primary-rgb: 77, 163, 219;
+  --bs-link-color-rgb: 77, 163, 219;
+  --bs-link-hover-color-rgb: 123, 187, 229;
+
+  --cor-superficie: #2E292B;
+  --cor-destaque-hover: #7BBBE5;
+  --cor-texto-botao: #231F20;
+  --cor-trilho: #3D3739;
+  --sombra: rgba(0, 0, 0, 0.5);
+}
+
+:root {
+  --bs-border-radius: 0.75rem;
+  --bs-body-font-family: 'Poppins', sans-serif;
+}
+
+.bg-brand {
+  background-color: var(--cor-superficie) !important;
+  color: var(--bs-body-color) !important;
+}
+
+.text-brand {
+  color: var(--bs-primary);
+}
+
+.btn-primary {
+  --bs-btn-color: var(--cor-texto-botao);
+  --bs-btn-bg: var(--bs-primary);
+  --bs-btn-border-color: var(--bs-primary);
+  --bs-btn-hover-color: var(--cor-texto-botao);
+  --bs-btn-hover-bg: var(--cor-destaque-hover);
+  --bs-btn-hover-border-color: var(--cor-destaque-hover);
+  --bs-btn-active-color: var(--cor-texto-botao);
+  --bs-btn-active-bg: var(--cor-destaque-hover);
+  --bs-btn-active-border-color: var(--cor-destaque-hover);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--bs-primary);
+  --bs-btn-border-color: var(--bs-primary);
+  --bs-btn-hover-color: var(--cor-texto-botao);
+  --bs-btn-hover-bg: var(--bs-primary);
+  --bs-btn-hover-border-color: var(--bs-primary);
+}
+
+.card {
+  border: 0;
+  box-shadow: 0 8px 24px var(--sombra);
+}
+
+.progress {
+  --bs-progress-bg: var(--cor-trilho);
+  height: 1.25rem;
+}
+
+.interesse {
+  min-height: 320px;
+  overflow: hidden;
+}
+
+.interesse img {
+  height: 100%;
+  object-fit: cover;
+  transition: transform .4s ease;
+}
+
+.interesse .card-img-overlay {
+  background: linear-gradient(to top, rgba(0, 0, 0, .85), rgba(0, 0, 0, 0) 60%);
+}
+
+.interesse:hover img {
+  transform: scale(1.08);
+}
+
+@media (hover: hover) {
+  .interesse-desc {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: all .3s ease;
+  }
+  .interesse:hover .interesse-desc {
+    max-height: 8rem;
+    opacity: 1;
+  }
+}
